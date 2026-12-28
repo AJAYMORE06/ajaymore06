@@ -1,14 +1,14 @@
-## 💫 About Me:
+## 💫 About Me
 • 🔭 I'm currently working on IntelliPrep - an AI-powered adaptive technical interview preparation platform<br>
 • 🤝 I'm looking for help with scaling products & growth strategies<br>
 • 🌱 I'm currently exploring AI/ML, Agentic AI & autonomous systems<br>
 • 💬 Ask me about full-stack development or AI integrations<br>
 • ⚡ Fun fact: I built an AI interview coach that identifies knowledge gaps, adapts questions and provides personalised feedback.
 
-## 🌐 Socials:
+## 🌐 Socials
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ajaymore6995/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:more.ajay6995@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?logo=googlechrome&logoColor=white)](https://ajaymore06.github.io/Ajay-More-Portfolio/)
 
-## 💻 Tech Stack:
+## 💻 Tech Stack
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFDD54)
@@ -50,7 +50,7 @@
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
 
-## 📊 GitHub Stats:
+## 📊 GitHub Stats
 <p align="left"><img width="280" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ajaymore06&theme=tokyonight" /><img width="280" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ajaymore06&theme=tokyonight" /></p>
 <p align="left"><img width="565" src="https://streak-stats.demolab.com?user=ajaymore06&theme=tokyonight&hide_border=true&card_height=150" /></p>
 <p align="left"><img width="565" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ajaymore06&theme=tokyonight" /></p>
