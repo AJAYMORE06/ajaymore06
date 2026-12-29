@@ -6,7 +6,7 @@
 • ⚡ Fun fact: I built an AI interview coach that identifies knowledge gaps, adapts questions and provides personalised feedback.
 
 ## 🌐 Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ajaymore6995/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:more.ajay6995@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?logo=googlechrome&logoColor=white)](https://ajaymore06.github.io/Ajay-More-Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ajaymore6995/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=more.ajay6995@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?logo=googlechrome&logoColor=white)](https://ajaymore06.github.io/Ajay-More-Portfolio/)
 
 ## 💻 Tech Stack
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
